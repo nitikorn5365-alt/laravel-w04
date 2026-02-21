@@ -30,3 +30,4 @@ class CommunitiesSeeder extends Seeder
     ]);
     }
 }
+
